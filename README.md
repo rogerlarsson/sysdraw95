@@ -1,3 +1,7 @@
 # SysDraw 95
 
 SysDraw 95 is a self-contained, single-file (index.html) client-side vector diagramming application.
+
+![SysDraw 95 Screenshot](screenshot95.png)
+
+![SysDraw 95 Screenshot](screenshot26.png)
