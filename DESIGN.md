@@ -2,7 +2,7 @@
 
 ## 1. Architecture Overview
 
-**SysDraw 95** is a self-contained, single-file (`sysdraw95.html`) client-side vector diagramming application built with vanilla JavaScript, HTML5, CSS custom properties, and native SVG DOM manipulation. Zero build steps or runtime dependencies are required (Tailwind CSS is optional for utility layout; all core themes and bevels are pure CSS).
+**SysDraw 95** is a self-contained, single-file (`index.html`) client-side vector diagramming application built with vanilla JavaScript, HTML5, CSS custom properties, and native SVG DOM manipulation. Zero build steps or runtime dependencies are required (Tailwind CSS is optional for utility layout; all core themes and bevels are pure CSS).
 
 ## 2. State & Data Model
 
